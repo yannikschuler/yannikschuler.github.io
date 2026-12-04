@@ -124,22 +124,22 @@ You can find more detailed information and references for each talk in this <a h
         <td>Mateo Fontana</td>
       </tr>
       <tr>
-        <td>11</td>
+        <td></td>
         <td>03.12.</td>
+        <td><b>cancelled</b>b></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>10.12.</td>
         <td>The Gromov-Witten/Hurwitz correspondence</td>
         <td>Alec Kalman</td>
       </tr>
       <tr>
         <td>12</td>
-        <td>10.12.</td>
+        <td>17.12.</td>
         <td>Recap of main results</td>
         <td>Rivaldo Cifuentes Monroy</td>
-      </tr>
-      <tr>
-        <td>13</td>
-        <td>17.12.</td>
-        <td></td>
-        <td></td>
       </tr>
     </tbody>
   </table>
