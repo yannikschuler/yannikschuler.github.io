@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   address: "email: <a href='mailto:yannik.schuler(at)math(dot)ethz(dot)ch'>yannik.schuler (at) math (dot) ethz (dot) ch</a>"
 
-news: true  # includes a list of news items
+news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
